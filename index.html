@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic HTML</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      line-height: 1.6;
+    }
+    header {
+      margin-bottom: 1.5rem;
+    }
+    nav a {
+      margin-right: 1rem;
+      text-decoration: none;
+      color: #0066cc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Basic HTML Example</h1>
+    <p>This page shows a simple HTML structure with headings, links, lists, and a form.</p>
+  </header>
+
+  <section>
+    <h2>HTML Elements</h2>
+    <p>HTML documents are built from elements. Each element has a start tag, content, and an end tag.</p>
+    <ul>
+      <li><strong>&lt;h1&gt;</strong> through <strong>&lt;h6&gt;</strong> for headings</li>
+      <li><strong>&lt;p&gt;</strong> for paragraphs</li>
+      <li><strong>&lt;a&gt;</strong> for links</li>
+      <li><strong>&lt;ul&gt;</strong> and <strong>&lt;li&gt;</strong> for lists</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Navigation</h2>
+    <nav>
+      <a href="#elements">Elements</a>
+      <a href="#form">Form</a>
+    </nav>
+  </section>
+
+  <section id="form">
+    <h2>Example Form</h2>
+    <form>
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="Your name"><br><br>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="you@example.com"><br><br>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+</body>
+</html>
